@@ -1,0 +1,6 @@
+pandas
+numpy
+pyzmq
+lightgbm
+torch
+MetaTrader5; sys_platform == 'win32'
